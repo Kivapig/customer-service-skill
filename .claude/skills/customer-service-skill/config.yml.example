@@ -1,0 +1,15 @@
+database:
+  # Supported directly: sqlite. Other databases require SQLAlchemy and a matching driver.
+  # type: sqlite
+  # path: ./company.db
+
+  type: mysql
+  username: username
+  password: password
+  url: jdbc:mysql://xx.xxx.xx.xx:3306/tableName
+
+query:
+  max_rows: 100
+
+knowledge_base:
+  path: D:\interview-exam\enterprise-qa-data\knowledge
